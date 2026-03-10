@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="conteiner">
+        <hr>
+        <p id="visor"></p>
+
+        <div class="cinterno">
+            <div class="verticais">
+                <div class="n" onclick="numero(7)">7</div>
+                <div class="n" onclick="numero(8)">8</div>
+                <div class="n">9</div>
+                <div class="n">%</div>
+            </div>
+            <div class="verticais">
+                <div class="n">4</div>
+                <div class="n">5</div>
+                <div class="n">6</div>
+                <div class="n">x</div>
+            </div>
+            <div class="verticais">
+                <div class="n">1</div>
+                <div class="n">2</div>
+                <div class="n">3</div>
+                <div class="n">-</div>
+            </div>
+            <div class="verticais">
+                <div class="n" onclick="clear()">c</div>
+                <div class="n">0</div>
+                <div class="n">+</div>
+                <div class="n">=</div>
+            </div>
+        </div>
+    </div>
+    <h1 style="color: red;">versao de teste (em desenvolvimento)</h1>
+</body>
+<script>
+
+    //let num = document.getElementsByClassName("verticais.value")
+
+    function numero(a){
+        var numero = document.getElementById('visor').innerHTML;
+        document.getElementById('visor').innerHTML= numero + a;
+    }
+
+    function clear()
+    {
+         document.getElementById('visor').innerHTML= ""
+    }
+</script>
+</html>

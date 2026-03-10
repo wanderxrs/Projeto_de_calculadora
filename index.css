@@ -1,0 +1,58 @@
+body{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+.conteiner{
+    background-color: gray;
+    height: 700px;
+    width: 500px;
+    border-radius: 10px;
+    align-items: center;
+   
+}
+#visor{
+    height: 100px;
+    width: 400px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 40px;
+}
+.cinterno{
+    background-color: azure;
+    height: 500px;
+    width: 400px;
+    margin-left: auto;
+    margin-right:auto ;
+    margin-top: 30px;
+    border-radius: 10px;
+    flex-direction: column;
+    gap: 10px;
+    display: flex;
+}
+.verticais{
+    height: 100px;
+    width: 380px;
+    margin: 10px;
+    display: flex;
+    gap: 10px;
+}
+.n{
+    background-color: aqua;
+    height: 97px;
+    width: 100px;
+    justify-content: center;
+    display: flex;
+    font-size: 44px;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 15px;
+}
+.n:hover{
+    background-color: rgb(85, 147, 201);
+}
+.n:active{
+    background-color: blue;
+}
